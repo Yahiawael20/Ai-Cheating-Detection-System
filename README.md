@@ -106,10 +106,30 @@ Then evaluates them using a **Scoring System** instead of direct detection.
 
 ---
 
-##  Installation
+# 🛠️ Installation & Setup
 
 ```bash
+ 1️⃣ Clone the repo
 git clone https://github.com/Yahiawael20/cheating-detection.git
+
+ 2️⃣ Enter project folder
 cd cheating-detection
 
+ 3️⃣ Install requirements
 pip install -r requirements.txt
+
+ 4️⃣  Firebase Setup (manual step)
+ - Go to Firebase Console.
+ - Create a new project.
+ - Open Project Settings > Service Accounts.
+ - Click "Generate New Private Key"
+ - A file will be downloaded named: firebase_credentials.json
+
+ 5️⃣ Put File In This Location
+ cheating-detection/
+ ├── firebase_credentials.json
+ ├── main_gui.py
+
+ 6️⃣ use path in database code
+
+ 7️⃣ python main_gui.py
