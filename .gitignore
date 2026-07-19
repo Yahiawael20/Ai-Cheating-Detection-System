@@ -1,0 +1,11 @@
+# 🔐 Firebase / JSON secrets
+*.json
+serviceAccountKey.json
+
+# 🔐 API Keys & env
+.env
+.env.*
+config.py
+
+# 🧪 Virtual Environment
+venv/

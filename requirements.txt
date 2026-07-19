@@ -1,0 +1,17 @@
+# Core CV / AI — pinned to versions known to work together on Python 3.10
+# (newer mediapipe removed the old `mediapipe.solutions` API that
+# Face_Mesh.py depends on, hence the AttributeError otherwise)
+opencv-python==5.0.0.93
+mediapipe==0.10.9
+ultralytics==8.4.100
+
+# Pinned — newer protobuf breaks mediapipe (AttributeError: 'MessageFactory'
+# object has no attribute 'GetPrototype' / FieldDescriptor 'label')
+protobuf==3.20.3
+
+# Firebase (Firestore logging)
+firebase-admin
+
+# GUI
+customtkinter
+pillow
